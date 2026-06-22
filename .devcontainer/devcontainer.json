@@ -2,7 +2,7 @@
     "name": "admiral-denver: Python and LaTeX",
     "image": "ghcr.io/joejcollins/admiral-denver:latest",
     "features": {
-        "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+        "ghcr.io/devcontainers/features/docker-in-docker:3": {}
     },
     "hostRequirements": {
         "cpus": 2,
